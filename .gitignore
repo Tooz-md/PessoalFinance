@@ -1,0 +1,16 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Dados financeiros (NUNCA versionar)
+data/
+
+# Streamlit
+.streamlit/
+
+# VS Code
+.vscode/
