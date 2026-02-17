@@ -41,7 +41,7 @@ def top_despesas(df, n=10):
         df[df['valor'] < 0]
         .sort_values('valor')
         .head(n)
-        .loc[:, ['data', 'descricao', 'categoria', 'valor']]
+        [['data', 'descricao', 'categoria', 'valor']]
     )
 
 def despesas_recorrentes(df, min_meses=3):

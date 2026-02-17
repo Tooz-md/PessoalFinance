@@ -48,3 +48,10 @@ def categorizar(df, usar_ia=False, modelo_ia=None):
     df["categoria"] = df["categoria"].fillna("Outros")
 
     return df
+
+    if usar_ia and modelo_ia:
+        try:
+            categorias_ia = modelo_ia(df["descricao"].tolist())
+            df["categoria"] = categorias_ia
+        except Exception:
+            df["categoria"] = "Outros"
